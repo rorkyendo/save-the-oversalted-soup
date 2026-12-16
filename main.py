@@ -38,6 +38,11 @@ def main() -> None:
         "1.", "2.", "3.", "4.", "5."
     ], "five numbered steps first"
     assert lines[-1].startswith("Why it works:"), "why line ends it"
+    assert len(lines) == 6, "five steps plus one why line, no more"
+    # Timeline a stressed cook can trust: kettle and ladling overlap,
+    # then 8 + 3 minutes of simmering leaves slack inside 20.
+    assert "Taste. Still harsh?" in PLAN, "taste gate before swap two"
+    assert "do not bin it" in PLAN, "removed broth is saved"
     for needed in ("1.2 litres", "300g", "500ml", "8 minutes",
                    "3 minutes", "1 tablespoon lemon juice",
                    "freeze it later as seasoning"):
